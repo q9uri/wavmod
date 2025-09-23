@@ -16,8 +16,7 @@ def voicecanger_robot(
     f0 = pw.stonemask(raw_wave, _f0, t, samplerate)  # 基本周波数の修正 
     sp = pw.cheaptrick(raw_wave, f0, t, samplerate)  # スペクトル包絡の抽出 
     ap = pw.d4c(raw_wave, f0, t, samplerate)  # 非周期性指標の抽出
-    print(f0, sp, ap)
-
+    
     synthesized = pw.synthesize(_f0, sp, ap, samplerate)
     sf.write(file=output_wav_path, data=synthesized, samplerate=samplerate)
 
