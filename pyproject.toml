@@ -8,6 +8,7 @@ dependencies = [
     "librosa>=0.11.0",
     "numpy==1.26.4",
     "pydub>=0.25.1",
+    "pyworld-prebuilt==0.3.5.post1",
     "soundfile>=0.13.1",
 ]
 

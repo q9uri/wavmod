@@ -364,6 +364,7 @@ dependencies = [
     { name = "librosa" },
     { name = "numpy" },
     { name = "pydub" },
+    { name = "pyworld-prebuilt" },
     { name = "soundfile" },
 ]
 
@@ -378,6 +379,7 @@ requires-dist = [
     { name = "librosa", specifier = ">=0.11.0" },
     { name = "numpy", specifier = "==1.26.4" },
     { name = "pydub", specifier = ">=0.25.1" },
+    { name = "pyworld-prebuilt", specifier = "==0.3.5.post1" },
     { name = "soundfile", specifier = ">=0.13.1" },
 ]
 
@@ -535,6 +537,41 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/a3/5c/00a0e072241553e1a7496d638deababa67c5058571567b92a7eaa258397c/pytest-8.4.2.tar.gz", hash = "sha256:86c0d0b93306b961d58d62a4db4879f27fe25513d4b969df351abdddb3c30e01", size = 1519618, upload-time = "2025-09-04T14:34:22.711Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/a8/a4/20da314d277121d6534b3a980b29035dcd51e6744bd79075a6ce8fa4eb8d/pytest-8.4.2-py3-none-any.whl", hash = "sha256:872f880de3fc3a5bdc88a11b39c9710c3497a547cfa9320bc3c5e62fbf272e79", size = 365750, upload-time = "2025-09-04T14:34:20.226Z" },
+]
+
+[[package]]
+name = "pyworld-prebuilt"
+version = "0.3.5.post1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/83/6a/8bf3be0d3842c06fa03fa3969d50748fd8938d805160bc4383ce69453bcc/pyworld_prebuilt-0.3.5.post1.tar.gz", hash = "sha256:5640189c3e54d564bcec4bfd9f694f3da8b131e6a21239cc412c66bccc3d1f85", size = 77240, upload-time = "2025-04-15T08:22:11.169Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/05/69/2f95318d2f48cf4d25398aa83496d45f39160cda54a8ef753e09d28a3dc5/pyworld_prebuilt-0.3.5.post1-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:ea9f4f3a17b5c54748598ddf25039f39ca30cd0a292140daef9a860d88060aa7", size = 386017, upload-time = "2025-04-15T08:21:16.699Z" },
+    { url = "https://files.pythonhosted.org/packages/2f/58/75119f410aefc344a811037adafd3ba7fb44dc7cc6d098ce0c212c854d5a/pyworld_prebuilt-0.3.5.post1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:8a3f7b686b20702d72eebeba27b91adf62408962c6060a3bed94d025233cbe4f", size = 206234, upload-time = "2025-04-15T08:21:18.164Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/59/2303273c458fa27160d40115a879521774f8708bc24d1d8cac1213d38cb7/pyworld_prebuilt-0.3.5.post1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:d3efd667d3e73678829bb0e9540e9719835089ec995188b41df62ecdf86e9057", size = 185391, upload-time = "2025-04-15T08:21:19.759Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/78/d9350c397cb966ed59f54b51fbc81d0df2793449358d117243e823319392/pyworld_prebuilt-0.3.5.post1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:dc19fef6113c029a9dea10c6f12bb9b589ca570b56e97b96a571538d366a6c3c", size = 1059476, upload-time = "2025-04-15T08:21:21.546Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/8c/22c113fa655abeb29950e36a01a810e4978932827e466f5fa79ff6fdfda9/pyworld_prebuilt-0.3.5.post1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e99179f7b5dc6c94c418f9df0b95b247646b61f68632ef17b29403d346c8ecda", size = 1117567, upload-time = "2025-04-15T08:21:23.422Z" },
+    { url = "https://files.pythonhosted.org/packages/68/6d/583b2f4871b68dd3d1d9e7af9437f7dda4a2aa0c734ac28a66fff2d396b8/pyworld_prebuilt-0.3.5.post1-cp311-cp311-win32.whl", hash = "sha256:2d9f0abf05f544b3ba3e292bea6efb3556c191381b57e1530b1de569bc826930", size = 148459, upload-time = "2025-04-15T08:21:24.568Z" },
+    { url = "https://files.pythonhosted.org/packages/be/2d/fb8404960602db0814291de4cc59bc15c90c215096fd1e3cb56015bf5bda/pyworld_prebuilt-0.3.5.post1-cp311-cp311-win_amd64.whl", hash = "sha256:f656d5e768200fd44f436d53a9e10e215d0cae631f3db905aa1dc1b964069c3c", size = 185306, upload-time = "2025-04-15T08:21:26.109Z" },
+    { url = "https://files.pythonhosted.org/packages/61/48/196e4139a68e2011fa5083d5f2dc06ebe0a4a662b38b9e29e6224b41af96/pyworld_prebuilt-0.3.5.post1-cp311-cp311-win_arm64.whl", hash = "sha256:e3fb1abc114bfc24faa5b5a8e47e9999268a642da0f8032a54ed60821e4b76f8", size = 150103, upload-time = "2025-04-15T08:21:27.163Z" },
+    { url = "https://files.pythonhosted.org/packages/51/95/127beb68117a6ebeeee9b079d189401f7d6704e1807a1214cbe1bf2a3383/pyworld_prebuilt-0.3.5.post1-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:6cadafd06ce2f1e6486f376dcdc6d384d817da08416f0b18ab9e982901c09571", size = 386383, upload-time = "2025-04-15T08:21:28.364Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/99/40f07e98b3094e350b77f9952a213a240c33f818f88dab6fdc86fea85350/pyworld_prebuilt-0.3.5.post1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:03a08f9d7977b1230e8c1fd5e7f6d8d469ff2fe0bb5992b89fc1a656c73521f4", size = 205705, upload-time = "2025-04-15T08:21:29.949Z" },
+    { url = "https://files.pythonhosted.org/packages/31/3a/5f3688796c524e9d97511ec6162956ce7552ecbdd185829ca8c6bb82c2ca/pyworld_prebuilt-0.3.5.post1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:93f587c8f93ca50d755b3ced7d1b02f154fb034466861dcb8c2df33da9e19a83", size = 186546, upload-time = "2025-04-15T08:21:30.991Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/04/5780828626311ba2b142eee10f500279c08e747909b51ba2a651cf1c98d6/pyworld_prebuilt-0.3.5.post1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:e3a3010b73e3ad91872dc5b6a7d73eca10c3e070a42db2a0749dfe36f542f8b0", size = 1023079, upload-time = "2025-04-15T08:21:32.986Z" },
+    { url = "https://files.pythonhosted.org/packages/7e/ed/fc2ef5b2b7bdd59f19f7ba71a0ae0c918235fcb09672d74c5649e2cef89e/pyworld_prebuilt-0.3.5.post1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ef6d7efad28482538d1db502c2f1ca2fe32042b5de81dc3a3ded28b608b8550c", size = 1080922, upload-time = "2025-04-15T08:21:35.376Z" },
+    { url = "https://files.pythonhosted.org/packages/20/0b/14933a6f995716695dfa89f159b50b239009509246b25be0a2bf23388b73/pyworld_prebuilt-0.3.5.post1-cp312-cp312-win32.whl", hash = "sha256:2e371340e8fc9e3d5834521654c2f309fa03c6d8e1ffe481349d77f57daf3567", size = 145874, upload-time = "2025-04-15T08:21:37.074Z" },
+    { url = "https://files.pythonhosted.org/packages/b7/a5/d1b4f666a3bc557642e40684b080d224593a664a3f1de2db2354e1e60384/pyworld_prebuilt-0.3.5.post1-cp312-cp312-win_amd64.whl", hash = "sha256:41bbdd0fd884062c45e1a4039a0f77a8eb00985047ba5ef5dabcd09a1678d019", size = 182454, upload-time = "2025-04-15T08:21:38.156Z" },
+    { url = "https://files.pythonhosted.org/packages/1e/37/85e28862364a2266c7c2bb7b9980a9ef6c53d395abfdb743553fb13cc229/pyworld_prebuilt-0.3.5.post1-cp312-cp312-win_arm64.whl", hash = "sha256:7f6355466b980fb863698ca89226f3d4379d6c8796d9d718346311c676cb75c1", size = 146040, upload-time = "2025-04-15T08:21:40.135Z" },
+    { url = "https://files.pythonhosted.org/packages/c9/da/017fedbe28a25b2074a6b50801a9bd00a03aa1e72f009602bb69a3d6de99/pyworld_prebuilt-0.3.5.post1-cp313-cp313-macosx_10_13_universal2.whl", hash = "sha256:63041bfda40cd38115a702059ddc4c232bfaba6f12863df738e0138af7303f07", size = 382133, upload-time = "2025-04-15T08:21:41.334Z" },
+    { url = "https://files.pythonhosted.org/packages/87/9a/5033346aa016c7bb8943909a63a4456a07e0999a6e5eba06ab1d9b7ffd33/pyworld_prebuilt-0.3.5.post1-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:31f2edd7ef2d9444ce7b9a59e7ab13f56334f61794cb564ed4affe4fa786c59d", size = 203155, upload-time = "2025-04-15T08:21:43.577Z" },
+    { url = "https://files.pythonhosted.org/packages/81/f9/610027a84149891112d4513b00c303548b4d798754b041d314c3135ffd44/pyworld_prebuilt-0.3.5.post1-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:ff32afc3ef27979d5cf0b64fa1c6824fb6b1af7e81d70b64f061d601de549394", size = 184525, upload-time = "2025-04-15T08:21:44.734Z" },
+    { url = "https://files.pythonhosted.org/packages/11/85/b1034e7da2743da88ff7cd3eab6f873545b7e03d75c94f95e666f7fe1c6a/pyworld_prebuilt-0.3.5.post1-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:1fbc686ff8aefcbd0df314f7ad4717d29812ef795cf3eda8e2161789f997bd71", size = 1025669, upload-time = "2025-04-15T08:21:46.443Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/ab/e1a17bd406a50b8e72aff5f7cd5c841d161486392b98891960b4e2cdfb4a/pyworld_prebuilt-0.3.5.post1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0875d268d977402ddf418e459016183307b770c85c8f802e5bac4dec6463c728", size = 1081681, upload-time = "2025-04-15T08:21:47.691Z" },
+    { url = "https://files.pythonhosted.org/packages/1a/d5/7a02de9e2b081bb39e775e779f29e92e0809837dbdc2ccb4140f38d3411c/pyworld_prebuilt-0.3.5.post1-cp313-cp313-win32.whl", hash = "sha256:e335713b5d8aa53577e8d70b9e1f8d518e19508a5d091a27b1209267df27354e", size = 145559, upload-time = "2025-04-15T08:21:48.806Z" },
+    { url = "https://files.pythonhosted.org/packages/c8/44/5c20e8faa0a81255786c33053d7b73173aa966acf05ae128e60d859f2967/pyworld_prebuilt-0.3.5.post1-cp313-cp313-win_amd64.whl", hash = "sha256:09cf4994a31c1b58ec3f7b144d36ac0a406a99d17edb7631907e2c927c6bb1dc", size = 182192, upload-time = "2025-04-15T08:21:49.839Z" },
+    { url = "https://files.pythonhosted.org/packages/88/db/1c2d199e8f7a896713c10b5527a69bc9b9279abd3c3d19a942ea4d66e21c/pyworld_prebuilt-0.3.5.post1-cp313-cp313-win_arm64.whl", hash = "sha256:6760924afd0a011fec03b52c4721ce9a14e13d71bd40b2c9440d8737651dc330", size = 145916, upload-time = "2025-04-15T08:21:50.954Z" },
 ]
 
 [[package]]
