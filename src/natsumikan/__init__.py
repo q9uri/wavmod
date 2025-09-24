@@ -20,6 +20,19 @@ def voicecanger_robot(
     synthesized = pw.synthesize(_f0, sp, ap, samplerate)
     sf.write(file=output_wav_path, data=synthesized, samplerate=samplerate)
 
+
+def voicecanger_down(
+    input_wav_path: Path | str,
+    output_wav_path: Path | str
+    ):
+    wav_pitch_change(input_wav_path, output_wav_path, -6)
+
+def voicecanger_up(
+    input_wav_path: Path | str,
+    output_wav_path: Path | str
+    ):
+    wav_pitch_change(input_wav_path, output_wav_path, 6)
+
 def add_white_noise(
         input_wav_path: Path | str,
         output_wav_path: Path | str,
@@ -68,7 +81,8 @@ def wav_pitch_change(
     ):
 
     raw_wave, samplerate = sf.read(input_wav_path)
-    librosa.effects.pitch_shift(raw_wave, sr=samplerate, n_steps=n_steps)
+    raw_wave, samplerate = sf.read(input_wav_path)
+    raw_wave = librosa.effects.pitch_shift(raw_wave, sr=samplerate, n_steps=n_steps)
     sf.write(file=output_wav_path, data=raw_wave, samplerate=samplerate)
 
 #----------------------------------------------------------------------------------------------

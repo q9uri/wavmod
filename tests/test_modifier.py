@@ -4,6 +4,8 @@ from natsumikan import (
     convert_to_reverb,
     cahnge_speed,
     voicecanger_robot,
+    voicecanger_down,
+    voicecanger_up,
     add_white_noise
 )
 from pathlib import Path
@@ -15,7 +17,10 @@ reimu_echo_wav_path = wav_dir_path / "reimu_echo.wav"
 reimu_white_noise_path = wav_dir_path / "reimu_white_noise.wav"
 
 reimu_slow_path = wav_dir_path / "reimu_slow.wav"
-reimu_robot_path = wav_dir_path / "reimu_robot.wav"
+
+reimu_vc_robot_path = wav_dir_path / "reimu_vc_robot.wav"
+reimu_vc_down_path = wav_dir_path / "reimu_vc_down.wav"
+reimu_vc_up_path = wav_dir_path / "reimu_vc_up.wav"
 
 youmu_wav_path = wav_dir_path / "youmu.wav"
 youmu_reverb_wav_path = wav_dir_path / "youmu_reverb.wav"
@@ -25,7 +30,13 @@ def test_cahnge_speed():
     cahnge_speed(reimu_wav_path, reimu_slow_path, speed=0.5)
 
 def test_voicecanger_robot():
-    voicecanger_robot(reimu_wav_path, reimu_robot_path)
+    voicecanger_robot(reimu_wav_path, reimu_vc_robot_path)
+
+def test_voicecanger_down():
+    voicecanger_down(reimu_wav_path, reimu_vc_down_path)
+
+def test_voicecanger_up():
+    voicecanger_up(reimu_wav_path, reimu_vc_up_path)
 
 def test_white_noise():
     add_white_noise(reimu_wav_path, reimu_white_noise_path)
